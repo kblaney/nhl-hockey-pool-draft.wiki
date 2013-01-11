@@ -1,6 +1,5 @@
 To run a draft:
 
-1. Launch the program.
 1. Create a new draft:
     1. On the main menu, select "File->New regular season draft..." or "File->New playoff draft...".
     1. In the pop-up dialog, enter the number of rounds in the draft and then click on the OK button.
