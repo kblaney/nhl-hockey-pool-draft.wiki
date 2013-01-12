@@ -11,3 +11,15 @@ NHL Hockey Pool Draft requires that the target system has Java 1.6 or higher ins
 Download the zip file of NHL Hockey Pool Draft from [here](https://www.dropbox.com/s/2cxq1cgynpv7vd3/nhl-hockey-pool-draft-dist.zip).
 
 # Installation
+
+To install NHL Hockey Pool Draft:
+
+Unzip the downloaded zip file.  This should create a folder named `nhl-hockey-pool-draft` with three files inside it:
+
+* `nhl-hockey-pool-draft-executable.jar`
+* `players.csv.txt`
+* `playoffTeams.csv.txt`
+
+Test that the program has been installed properly:
+
+* Run the program by double-clicking on `nhl-hockey-pool-draft-executable.jar` in a Windows explorer menu.  If doing so opens a Window that says `Hockey Pool!` and shows the logs of every NHL team, NHL Hockey Pool Draft has been successfully installed.  Congratulations!  Now you're ready to dominate your pool.
