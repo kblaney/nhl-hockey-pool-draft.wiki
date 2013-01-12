@@ -4,7 +4,7 @@ NHL Hockey Pool Draft requires that the target system has Java 1.6 or higher ins
 
 1. Open a Command Prompt window (Start Menu->All Programs->Accessories->Command Prompt on Windows 7, something similar on other Windows variants).
 2. In the Command Prompt window, enter the command `java -version`.
-3. The output should include `java version "1.6.0_26"` or something equivalent.
+3. The output should include `java version "1.6.0_25"` or something equivalent.
 
 ## Example
 
