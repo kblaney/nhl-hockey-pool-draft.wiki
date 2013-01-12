@@ -4,7 +4,14 @@ NHL Hockey Pool Draft requires that the target system has Java 1.6 or higher ins
 
 1. Open a Command Prompt window (Start Menu->All Programs->Accessories->Command Prompt on Windows 7, something similar on other Windows variants).
 2. In the Command Prompt window, enter the command `java -version`.
-3. The output should include `java version "1.6.0_38"` or something equivalent.
+3. The output should include `java version "1.6.0_26"` or something equivalent.
+
+## Example
+
+    C:\>java -version
+    java version "1.6.0_25"
+    Java(TM) SE Runtime Environment (build 1.6.0_25-b06)
+    Java HotSpot(TM) 64-Bit Server VM (build 20.0-b11, mixed mode)
 
 # Download
 
@@ -22,4 +29,4 @@ Unzip the downloaded zip file.  This should create a folder named `nhl-hockey-po
 
 Test that the program has been installed properly:
 
-* Run the program by double-clicking on `nhl-hockey-pool-draft-executable.jar` in a Windows explorer menu.  If doing so opens a Window that says `Hockey Pool!` and shows the logs of every NHL team, NHL Hockey Pool Draft has been successfully installed.  Congratulations!  Now you're ready to dominate your pool.
+* Run the program by double-clicking on `nhl-hockey-pool-draft-executable.jar` in a Windows explorer menu.  If doing so opens a Window that says `Hockey Pool!` and shows the logs of every NHL team, NHL Hockey Pool Draft has been successfully installed.  Congratulations!  Now you're ready to dominate your pool!
