@@ -1,5 +1,7 @@
 # Requirements
 
+# Requirements
+
 NHL Hockey Pool Draft requires that the target system has Java 1.6 or higher installed.  To determine if the requirement is met:
 
 1. Open a Command Prompt window (Start Menu->All Programs->Accessories->Command Prompt on Windows 7, something similar on other Windows variants).
