@@ -1,0 +1,10 @@
+* Create the list of players:
+   * Manually save Rotoworld depth charts to `C:/data/hockeyPool/rotoWorldDepthCharts.txt`.
+   * Run `C:/git/rotoworld-nhl-depth-charts-parser` to create `C:/data/hockeyPool/players.csv.txt`.
+   * Copy `players.csv.txt` to this Git project, check in the changes, and push them to the remote repository.
+* Download player photos:
+   * Run `C:/git/nhlpa-photo-downloader` to put JPG images in `C:/data/hockeyPool/nhlpa-photos`.
+   * Manually download photos to `C:/data/hockeyPool/nhlpa-photos` when there is a name discrepancy between Rotoworld and NHLPA (for example, Teddy Purcell vs. Ted Purcell).
+   * Make sure that all images are the same size: Right-click -> Snagit -> Batch convert images)
+   * Delete all player photos from this project's `src/main/resources/nhlpa-photos` folder.
+   * Copy all player photos from `C:/data/hockeyPool/nhlpa-photos` to this project's `src/main/resources/nhlpa-photos folder`.
