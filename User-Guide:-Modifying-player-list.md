@@ -13,6 +13,7 @@ Each line of the player file contains the following fields separated by a comma:
 * Last name
 * Team shortform
     * `ANA` for Anaheim Ducks
+    * `ARI` for Arizona Coyotes
     * `BOS` for Boston Bruins
     * `BUF` for Buffalo Sabres
     * `CGY` for Calgary Flames
@@ -33,7 +34,6 @@ Each line of the player file contains the following fields separated by a comma:
     * `NYR` for New York Rangers
     * `OTT` for Ottawa Senators
     * `PHI` for Philadelphia Flyers
-    * `PHO` for Phoenix Coyotes
     * `PIT` for Pittsburgh Penguins
     * `SJ` for San Jose Sharks
     * `STL` for St. Louis Blues
