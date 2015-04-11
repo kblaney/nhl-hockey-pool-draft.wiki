@@ -23,13 +23,13 @@ NHL Hockey Pool Draft is distributed as a zip file that contains a folder named 
 * `players.csv.txt`
 * `playoffTeams.csv.txt`
 
-For a 2013 NHL Playoff pool, download the zip file [here](https://www.dropbox.com/s/3gc2g3in0lng3mj/nhl-hockey-pool-draft-dist.zip).
+For a 2015 NHL Playoff pool, download the zip file [here](https://www.dropbox.com/s/2cxq1cgynpv7vd3/nhl-hockey-pool-draft-dist.zip?dl=0).
 
-To install NHL Hockey Pool Draft, extract the contents of the downloaded zip file:
+To install NHL Hockey Pool Draft, extract the contents of the downloaded zip file. Here's how to do that on a Windows machine:
 
 1. Right-click on the file.
 1. Select `Extract All...`.
-1. Select the folder in which to extract the files.  A reasonable folder is `C:\Program Files`. (Extracting the files will create an `nhl-hockey-pool-draft` folder within the selected folder.)
+1. Select the folder in which to extract the files. Extracting the files will create an `nhl-hockey-pool-draft` folder within the selected folder.
 1. Make sure the `Show extracted files when complete` option is selected.
 1. Click the `Extract` button.
 1. If you select a folder that requires administrator permission to copy to, you need to click the `Continue` button to grant permission.
