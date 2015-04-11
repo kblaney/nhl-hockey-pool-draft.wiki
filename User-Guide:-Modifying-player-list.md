@@ -3,7 +3,7 @@ NHL Hockey Pool Draft comes pre-installed with a player file that includes most 
 1. If NHL Hockey Pool Draft is running, close it.
 1. Open Windows Explorer.
 1. Browse to the folder in which NHL Hockey Pool Draft was installed.
-1. Open player file (`players.csv.txt`) in a text editor.
+1. Open the player file (`players.csv.txt`) in a text editor.
 
 **It is important to edit the file in a text editor (such as [Notepad++](http://notepad-plus-plus.org/) or NotePad) rather than in a spreadsheet editor (such as Microsoft Excel or OpenOffice Calc).**
 
