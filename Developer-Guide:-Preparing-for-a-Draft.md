@@ -6,6 +6,7 @@
    * Empty the `C:/data/hockeyPool/nhlpa-photos` folder.
    * Run `C:/git/nhlpa-photo-downloader` to put JPG images in `C:/data/hockeyPool/nhlpa-photos`.
    * Manually download photos to `C:/data/hockeyPool/nhlpa-photos` when there is a name discrepancy between Rotoworld and NHLPA (for example, Teddy Purcell vs. Ted Purcell).
+   * When a new player doesn't have an image, copy `nhl-hockey-pool-draft/nhl-hockey-pool-draft/src/main/resources/unknown-player-photo.jpg` to `C:/data/hockeyPool/nhlpa-photos` and rename the copied file to match the missing player (for example, `Frank_Vatrano.jpg`).
    * Make sure that all images are the same size:
       * Right-click -> Snagit -> Batch convert images
    * Delete all player photos from this project's `src/main/resources/nhlpa-photos` folder.
