@@ -40,6 +40,7 @@ Each line of the player file contains the following fields separated by a comma:
     * `TB` for Tampa Bay Lightning
     * `TOR` for Toronto Maple Leafs
     * `VAN` for Vancouver Canucks
+    * `VEG` for Vegas Golden Knights
     * `WAS` for Washington Capitals
     * `WIN` for Winnipeg Jets
 * Position shortform:
